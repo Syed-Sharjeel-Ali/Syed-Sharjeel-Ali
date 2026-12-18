@@ -1,17 +1,18 @@
-<h1 align="center">☁️ Syed Sharjeel Ali</h1>
-<h3 align="center">Associate Cloud/DevOps Engineer</h3>
+<p align="center">
+  <strong style="font-size: 2em;">☁️ Syed Sharjeel Ali (Cloud/DevOps)</strong>
+</p>
 
----
-<p align="left">
-   <a href="https://linkedin.com/in/syedsharjeel-ali">
-      <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<p align="center">
+  <a href="https://github.com/yourusername">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&height=40&background=00000000&lines=AWS+%7C+Terraform+%7C+Docker+%7C+CI%2FCD;Building+and+automating+cloud+infrastructure;Documenting+everything+so+it+can+be+reproduced" alt="Typing SVG" />
+  </a>
 </p>
 
 ---
-<p align="center">
-  <a href="https://github.com/yourusername">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=AWS+%7C+Terraform+%7C+Docker+%7C+CI%2FCD;Building+and+automating+cloud+infrastructure;Documenting+everything+so+it+can+be+reproduced" alt="Typing SVG" />
-  </a>
+
+<p align="left">
+   <a href="https://linkedin.com/in/syedsharjeel-ali">
+      <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 ---
