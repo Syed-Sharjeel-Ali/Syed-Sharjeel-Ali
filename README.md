@@ -1,16 +1,59 @@
-## Hi there 👋
+# ☁️ Syed Sharjeel Ali
 
-<!--
-**Syed-Sharjeel-Ali/Syed-Sharjeel-Ali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Associate Cloud Engineer building AWS infrastructure, automating deployments,  
+and documenting the process so it can be reproduced.
 
-Here are some ideas to get you started:
+<p align="left">
+   <a href="https://linkedin.com/in/syedsharjeel-ali">
+      <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Languages and Tools
+
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+---
+
+### 🚀 What I'm working on
+
+- **my-devops-lab** — Flask app containerized with Docker, deployed to AWS EC2 via Terraform, reverse-proxied by Nginx, auto-deployed with GitHub Actions.
+- **Currently exploring:** Blue/Green deployments with ALB target groups, Terraform modules, CloudWatch alerting.
+
+---
+
+### 📌 Featured Projects
+
+**[my-devops-lab](https://github.com/yourusername/my-devops-lab)**  
+Flask app containerized with Docker, deployed to AWS EC2 via Terraform, reverse-proxied by Nginx, auto-deployed with GitHub Actions.
+
+**[vpc-terraform-lab](https://github.com/yourusername/vpc-terraform-lab)**  
+Terraform configuration that provisions a VPC, public subnet, security group, and EC2 instance from scratch, with a README explaining each resource.
+
+**[docker-nginx-lab](https://github.com/yourusername/docker-nginx-lab)**  
+Docker Compose setup running an app behind Nginx reverse proxy with SSL/HTTPS configuration and documented setup steps.
+
+---
+
+### 💼 Work Highlights
+
+- **AWS networking & microservices deployment** — Designed VPC, subnets, route tables, IGW/NAT, ALB/NLB; deployed backend microservices on EC2 with Docker and frontend on S3 + CloudFront.
+- **CI/CD & zero-downtime releases** — Built Jenkins and GitLab pipelines; executed Blue/Green deployments across Testing, Staging, and Production with rollback support.
+- **Monitoring & alerting** — Set up CloudWatch dashboards, alarms, and SNS/SQS event-driven alerting; monitored RDS and self-managed MongoDB on EC2.
+
+> Code for client/contract work is not public. Lab projects above are public and reproducible.
+
+---
+
+### 📊 GitHub Stats
+
+![Syed's GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=gruvbox&hide=stars)
