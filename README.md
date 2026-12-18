@@ -1,5 +1,5 @@
 <p align="center">
-  <strong style="font-size: 2em;">☁️ Syed Sharjeel Ali (Cloud/DevOps)</strong>
+  <strong style="font-size: 2.6em;">☁️ Syed Sharjeel Ali (Cloud/DevOps)</strong>
 </p>
 
 <p align="center">
